@@ -19,6 +19,7 @@ video = args['video']
 ```
 #####2. Read and show the image
 ```python
+import cv2
 # Load the image path
 path = "path/to/the/image"
 # Read the image
@@ -27,6 +28,7 @@ cv2.imread(path)
 cv2.imshow("Original",path)
 # Wait for user input to stop  the program
 cv2.waitKey(0)
+cv2.destroyAllWindowns()
 ```
 
 
