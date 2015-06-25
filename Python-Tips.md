@@ -24,7 +24,9 @@ path = "path/to/the/image"
 # Read the image
 cv2.imread(path)
 # Show the image
-cv2.imshow(path)
+cv2.imshow("Original",path)
+# Wait for user input to stop  the program
+cv2.waitKey(0)
 ```
 
 
